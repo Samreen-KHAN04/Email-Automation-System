@@ -1,0 +1,12 @@
+Contact_Name,Reminder_Title,Reminder_Date,Reminder_Time,Message_Body,Priority
+Alice Johnson,Weekly Sales Meeting,2026-05-07,10:00,Please prepare Q2 sales report,High
+Bob Smith,Code Review,2026-05-07,14:30,Review the authentication module,Medium
+Carol Davis,Marketing Campaign Launch,2026-05-08,09:00,Final check of social media posts,High
+David Wilson,Customer Support Training,2026-05-08,11:00,New ticket system training session,Medium
+Emma Brown,Employee Birthday,2026-05-09,08:00,Send birthday wishes to John,Low
+Frank Miller,Sprint Planning,2026-05-09,15:00,Prepare backlog for next sprint,High
+Grace Lee,Client Meeting,2026-05-10,13:30,Review proposal with Acme Corp,High
+Henry Taylor,Newsletter Draft,2026-05-10,16:00,Submit draft for weekly newsletter,Medium
+Alice Johnson,Project Deadline,2026-05-11,17:00,Finalize documentation,High
+Bob Smith,Server Maintenance,2026-05-12,22:00,Update security patches,Medium
+Samreen Begum,project Deadline,2026-05-06,19:20,Finalize documentation,High
